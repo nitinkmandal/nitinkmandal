@@ -1,35 +1,33 @@
 # 💫 About Me:
 <br>Hi 👋 I'm **Nitin Mandal**<br>
-💻 A passionate beginner developer from India<br><br>
+💻 A passionate beginner developer from India<br>
 
-🎯 **I’m currently working on**<br><br>
+🎯 **I’m currently working on**<br>
 * Web development projects using HTML, CSS, and JavaScript<br>
-* Building simple real-world projects to improve my skills<br><br>
+* Building simple real-world projects to improve my skills<br>
 
-🤝 **I’m looking to collaborate on**<br><br>
+🤝 **I’m looking to collaborate on**<br>
 * Beginner-friendly web projects<br>
-* Open source contributions<br><br>
+* Open source contributions<br>
 
-🆘 **I’m looking for help with**<br><br>
+🆘 **I’m looking for help with**<br>
 * React.js and Firebase<br>
-* Improving problem-solving skills<br><br>
+* Improving problem-solving skills<br>
 
-🌱 **I’m currently learning**<br><br>
+🌱 **I’m currently learning**<br>
 * C Programming<br>
 * JavaScript<br>
-* React.js<br><br>
+* React.js<br>
 
-💬 **Ask me about**<br><br>
+💬 **Ask me about**<br>
 * HTML, CSS, JavaScript basics<br>
-* My coding journey<br><br>
+* My coding journey<br>
 
-⚡ **Fun fact**<br><br>
-* I enjoy building simple and creative projects 🚀<br><br>
+⚡ **Fun fact**<br>
+* I enjoy building simple and creative projects 🚀<br>
 
----<br><br>
-
+---<br>
 ✨ *Focused on learning, building, and growing step by step in tech.*<br>
-
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nitin0x01)
@@ -48,5 +46,4 @@
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=nitinkmandal&theme=tokyonight&hide_border=true&layout=compact)
 
 ---<br>
-
 [![](https://visitcount.itsvg.in/api?id=nitinkmandal&icon=0&color=0)](https://visitcount.itsvg.in)
