@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>Hi 👋 I'm **Nitin **<br>
+<br>Hi 👋 I'm Nitin Kumar <br>
 💻 A passionate beginner developer from India<br>
 
 🎯 **I’m currently working on**<br>
