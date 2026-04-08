@@ -1,6 +1,6 @@
 # 💫 About Me:
 <br>Hi 👋 I'm Nitin Kumar <br>
-💻 A passionate beginner developer from India<br>
+💻 A passionate beginner developer <br>
 
 🎯 **I’m currently working on**<br>
 * Web development projects using HTML, CSS, and JavaScript<br>
